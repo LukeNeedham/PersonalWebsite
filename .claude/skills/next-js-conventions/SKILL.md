@@ -57,5 +57,5 @@ The long guide is `docs/next-js-app.md` in that repo. If you can reach GitHub, r
 ## Finishing work
 - **Always give the user the preview URL when work on the site completes.** Once CI's comment has it, paste it into the chat as
   a link on a line of its own.
-- **Always give the user the AppHub link too**: `📦 [Open in AppHub](https://www.lukeneedham.com/apphub/pr/<repo name>/<PR number>)`
+- **Always give the user the AppHub link too**: `📦 [Open in AppHub](https://www.lukeneedham.com/apphub/pr/<id>/<PR number>)`
   on a line of its own, and the same line at the very top of the PR description.
