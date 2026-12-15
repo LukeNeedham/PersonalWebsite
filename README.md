@@ -63,6 +63,10 @@ an article. A push to `main` of the blog repo rebuilds the site through a Vercel
 
 See [CREDITS.md](CREDITS.md).
 
+## Wishlist
+
+What is wanted next is in the [wishlist](https://github.com/LukeNeedham/PersonalWebsite/tree/main/wishlist), one Markdown file per idea.
+
 ## License
 
 All rights reserved. See [LICENSE](LICENSE).
