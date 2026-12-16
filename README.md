@@ -1,4 +1,8 @@
 <!-- Generated from readme.yml by LukeNeedham/ci-workflows (docs/readme.md). Edit readme.yml, not this file. -->
+<p align="center">
+  <img src="app-icon.png" width="128" alt="PersonalWebsite icon">
+</p>
+
 # PersonalWebsite
 
 The personal website of Luke Needham.
