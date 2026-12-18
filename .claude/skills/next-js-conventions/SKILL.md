@@ -48,7 +48,7 @@ The long guide is `docs/next-js-app.md` in that repo. If you can reach GitHub, r
 - One caller, `.github/workflows/web_pr.yml`, synced from ci-workflows. It lints, tests (if there is a `test` script) and builds
   every PR into `main`, renders the README from `readme.yml` and links the preview. It holds no settings.
 - **The preview is Vercel's own**: the repo is connected to a Vercel project, which deploys every PR. CI waits for that
-  deployment (no Vercel token) and posts the URL in a PR comment with the header `web-preview-link`. The URL is also in the comment as
+  deployment (no Vercel token) and puts the URL in the generated description of the PR, in the block `web-preview-link`. The URL is also there as
   `<!-- preview-url: https://... -->`, which AppHub reads.
 - **The preview must open without logging in to Vercel.** Deployment Protection (*Vercel Authentication*) is off for previews in the
   project's settings on Vercel. ci-workflows sets that up (New App does it for a new site, and *Vercel Setup* for an existing one), so
@@ -56,7 +56,7 @@ The long guide is `docs/next-js-app.md` in that repo. If you can reach GitHub, r
 - Production is deployed by Vercel itself when `main` changes: do not merge to `main` for any other reason.
 
 ## Finishing work
-- **Always give the user the preview URL when work on the site completes.** Once CI's comment has it, paste it into the chat as
+- **Always give the user the preview URL when work on the site completes.** Once CI's generated description has it, paste it into the chat as
   a link on a line of its own.
 - **Always give the user the AppHub link too**: `📦 [Open in AppHub](https://www.lukeneedham.com/apphub/pr/<id>/<PR number>)`
-  on a line of its own, and the same line at the very top of the PR description.
+  on a line of its own. CI puts the same line at the very top of the PR description: **never write or edit the PR description by hand**, it is generated from `PRs/<branch>/pr.json` and overwritten on every push.
