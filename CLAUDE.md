@@ -8,6 +8,8 @@
 - This is a website: it has no Android app and no APK. Every PR gets a preview deployment on Vercel, which CI
   checks and links in the PR description. **Always give the user the preview URL when work on this site completes**:
   once CI's description has it, paste it into the chat, as a link on a line of its own.
+- **Before writing or changing any code, read the `next-js-conventions` skill** (invoke it with the Skill tool) and check the task against it, including a wishlist item: if the
+  task conflicts with it, stop and tell the user before building. A hook blocks edits of source files until the skill has been read in the session.
 - **Always give the user the AppHub link when work on this site completes.** As soon as a PR is open,
   paste `📦 [Open in AppHub](https://www.lukeneedham.com/apphub/pr/personalwebsite/<PR number>)` into the chat
   on a line of its own, never inside a sentence (CI puts the same link at the top of the PR description).
