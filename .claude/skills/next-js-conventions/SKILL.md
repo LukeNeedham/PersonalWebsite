@@ -59,4 +59,4 @@ The long guide is `docs/next-js-app.md` in that repo. If you can reach GitHub, r
 - **Always give the user the preview URL when work on the site completes.** Once CI's generated description has it, paste it into the chat as
   a link on a line of its own.
 - **Always give the user the AppHub link too**: `📦 [Open in AppHub](https://www.lukeneedham.com/apphub/pr/<id>/<PR number>)`
-  on a line of its own. CI puts the same line at the very top of the PR description: **never write or edit the PR description by hand**, it is generated from `PRs/<branch>/pr.json` and overwritten on every push.
+  on a line of its own. CI puts the same line at the very top of the PR description: **never write or edit the PR description by hand**, it is generated from `PRs/<branch>/pr.json` (`session`, `description` and `testing`, a list of steps for a manual tester: edit only the steps that changed and keep the others word for word) and overwritten on every push.
