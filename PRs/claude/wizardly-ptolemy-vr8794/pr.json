@@ -1,0 +1,11 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj25h3GMKeEC98rB7Fgz",
+  "description": "Makes the site easier for search engines to crawl and index.\n\nThe wishlist item worried about click handlers standing in for links. I checked: the site has no `onClick` handlers, and every navigation already uses real `<a>` tags (`NextLink` / `ExternalLink`). So no refactor was needed there. What was missing is the rest of the SEO basics, added here:\n\n- Per-page title, description, canonical URL and Open Graph tags (`PageMetadataProvider`), and per-article metadata for blog posts.\n- `sitemap.xml` listing every page and blog article.\n- `robots.txt` pointing at the sitemap.\n- Site-wide `metadataBase`, default description and title template.\n\nThe site URL (`https://www.lukeneedham.com`) is set in `SiteProvider`; change it there if the canonical domain is different.\n\nRemoves `wishlist/seo.md`.",
+  "testing": [
+    "Open the preview and view the page source of the About, Projects, Blog and Socials pages: each has its own title, a meta description and a canonical link",
+    "Open a blog article and view its source: the title is the article title followed by '| Luke Needham', and it has Open Graph tags",
+    "Open /sitemap.xml: it lists the four pages and every blog article",
+    "Open /robots.txt: it allows all crawling and links to the sitemap"
+  ]
+}
