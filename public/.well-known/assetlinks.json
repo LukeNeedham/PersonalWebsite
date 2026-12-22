@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.lukeneedham.apphub",
-    "sha256_cert_fingerprints": ["8F:A2:30:33:62:EC:9E:5F:95:9C:B5:C7:1B:D6:0A:FE:08:00:F5:D9:01:67:19:7C:75:54:6D:28:79:2E:AC:AC"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lukeneedham.apphub",
+      "sha256_cert_fingerprints": [
+        "8F:A2:30:33:62:EC:9E:5F:95:9C:B5:C7:1B:D6:0A:FE:08:00:F5:D9:01:67:19:7C:75:54:6D:28:79:2E:AC:AC"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lukeneedham.wallet",
+      "sha256_cert_fingerprints": [
+        "D3:BE:34:C4:7A:79:EA:3F:6E:FD:77:3E:8D:6E:3B:D3:9F:62:40:5B:B7:F1:CF:10:07:8C:56:91:AF:9D:35:1D"
+      ]
+    }
   }
-}]
+]

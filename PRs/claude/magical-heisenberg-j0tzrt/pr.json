@@ -1,0 +1,8 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj241s3hViwgr9HGvyZE",
+  "description": "- **Wallet can open links from this site**: `/.well-known/assetlinks.json` now also lists the Wallet app (`com.lukeneedham.wallet`, with the SHA-256 fingerprint of its debug keystore), next to AppHub. Android needs this to open `https://www.lukeneedham.com/applink/wallet/...` links in the app without asking.\n- Every app's links live under `/applink/<app>/...`, so no route of the site changes.",
+  "testing": [
+    "Open `/.well-known/assetlinks.json` on the preview: it lists `com.lukeneedham.apphub` and `com.lukeneedham.wallet`, and the JSON is valid."
+  ]
+}
