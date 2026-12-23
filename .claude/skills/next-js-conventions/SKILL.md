@@ -53,10 +53,11 @@ The long guide is `docs/next-js-app.md` in that repo. If you can reach GitHub, r
 - **The preview must open without logging in to Vercel.** Deployment Protection (*Vercel Authentication*) is off for previews in the
   project's settings on Vercel. ci-workflows sets that up (New App does it for a new site, and *Vercel Setup* for an existing one), so
   never change it by hand. CI requests the preview anonymously and fails the PR, saying so, when Vercel asks for a login.
+- **App links**: `public/.well-known/assetlinks.json` (PersonalWebsite) lists every app that opens `https://www.lukeneedham.com/applink/<app>/...` (package name and the SHA-256 of its signing key); an app that gets its first deep link is added there, formatted with Prettier (`docs/next-js-app.md#app-links`).
 - Production is deployed by Vercel itself when `main` changes: do not merge to `main` for any other reason.
 
 ## Finishing work
 - **Always give the user the preview URL when work on the site completes.** Once CI's generated description has it, paste it into the chat as
   a link on a line of its own.
-- **Always give the user the AppHub link too**: `📦 [Open in AppHub](https://www.lukeneedham.com/apphub/pr/<id>/<PR number>)`
+- **Always give the user the AppHub link too**: `📦 [Open in AppHub](https://www.lukeneedham.com/applink/apphub/pr/<id>/<PR number>)`
   on a line of its own. CI puts the same line at the very top of the PR description: **never write or edit the PR description by hand**, it is generated from `PRs/<branch>/pr.json` (`session`, `description` and `testing`, a list of steps for a manual tester: edit only the steps that changed and keep the others word for word) and overwritten on every push.
